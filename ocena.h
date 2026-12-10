@@ -1,11 +1,16 @@
 #ifndef OCENA_H
 #define OCENA_H
 
+typedef struct {
+	char user_input[5];
+	char gen_result[5];
+	char trafienia[5]; // 0 - pudło, * - niedokł., # - dokł
+} Gra;
+
 // prototypy funkcji idą tutaj
 
-// IN: user input, generated string
-// OUT: indeks stringu, który użytkownik zgadł (od 0 do 3)
-// OUT: -1 gdy nic nie zgadł
-int ocena(char input[4], char str[4]);
+// IN: struktura typu Gra
+// OUT: 1 wygrana gra, zmienia wartości struktury
+int ocena(Gra *gra);
 
 #endif 
